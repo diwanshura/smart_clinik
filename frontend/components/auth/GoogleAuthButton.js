@@ -26,7 +26,7 @@ export function GoogleAuthButton({ label = 'Continue with Google', disabled = fa
         window.google.accounts.id.renderButton(googleBtnRef.current, {
           theme: 'outline',
           size: 'large',
-          width: '100%',
+          width: 350,
           text: 'continue_with',
           shape: 'rectangular',
         });
