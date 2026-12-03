@@ -64,7 +64,7 @@ Open http://localhost:3000. Demo logins (shown on the login page while `NEXT_PUB
 ## Deployment
 
 1. **Render (backend):** uses `render.yaml`. Set `MONGODB_URI`, `JWT_SECRET`, and `FRONTEND_URL=https://<your-app>.vercel.app`.
-2. **Vercel (frontend):** import the repo, set **Root Directory = `frontend`**, add `NEXT_PUBLIC_API_URL=https://<your-service>.onrender.com` (and the Firebase vars). Remove `NEXT_PUBLIC_SHOW_DEMO_LOGINS`.
+2. **Frontend (Vercel or Render Static Site):** import the repo and set **Root Directory = `frontend`**. For Render, use build command `npm install && npm run build` and publish directory `out` (no start command). Add `NEXT_PUBLIC_API_URL=https://<your-service>.onrender.com` and any Firebase vars in the hosting dashboard. Remove `NEXT_PUBLIC_SHOW_DEMO_LOGINS`.
 3. **MongoDB Atlas:** put the connection string in `MONGODB_URI`.
 
 ## Security notes
